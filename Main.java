@@ -6,21 +6,32 @@ public class Main{
     int num1;
     int num2;
     int opcion;
-
-
-    System.out.println("ingresa tu primer numero");
-    num1=entrada.nextInt();
-    System.out.println("ingresa tu segundo numero");
-    num2=entrada.nextInt();
+   
+    
+    do {
+    
 
     System.out.println("Que deseas hacer?");
     System.out.println("1 ----- Sumar");
     System.out.println("2 ----- Restar");
     System.out.println("3 ----- Multiplicar");
     System.out.println("4 ----- Dividir");
+    System.out.println("5 ----- Salir");
     opcion=entrada.nextInt();
 
+        if(opcion == 5){
+            break;
+        }
+
+        System.out.println("ingresa tu primer numero");
+        num1=entrada.nextInt();
+        System.out.println("ingresa tu segundo numero");
+        num2=entrada.nextInt();  
+      
+
    switch(opcion){
+    
+
     case 1:
         System.out.println("El resultado de la suma es " + (num1+num2));
         break;
@@ -47,7 +58,8 @@ public class Main{
         System.out.println("Opcion no valida");
    }
 
-
+   
+  }while (opcion != 5);
    entrada.close();
 
  }
